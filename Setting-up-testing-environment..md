@@ -24,7 +24,7 @@ python -m pytest tests.py
 ```
 
 Two environment values are used to determine the behavior of the tests:
-* EZRUM_BROWSER: defaults to "chrome". For now tests in firefox are not implemented but, the variable is left there as a way to possibly scale.
+* EZRUM_TEST_BROWSER: defaults to "chrome". For now tests in firefox are not implemented but, the variable is left there as a way to possibly scale.
 * EZRUM_HEADLESS: defaults to 1. When the variable has a value of 0, selenium driver is not passed the "headless" option and therefore, opens a browser and you can see your tests executing. This is very useful for debugging and learning to use the driver.
 
 [Here](https://www.twilio.com/blog/environment-variables-python) you can learn about environment variables and how to set them.
